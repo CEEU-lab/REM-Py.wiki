@@ -10,6 +10,6 @@ Se decargan avisos de oferta del marketplace de Properaty. Estos se agrupan por 
 
 Se reconstruyen patrones observados con precio de oferta a partir de geometrías de puntos previamente filtradas según el tipo de propiedad. Los valores observados se imputan al polígono de estimación (parcelas, manzanas, etc.)
 
-3. ** Entrenamiento para resolución de problemas de regresión **
+3. **Entrenamiento para resolución de problemas de regresión**
 
 En la sección `notebooks` se facilitan ejemplos de simulación de precios para parcelas sin casos observados. Los notebooks de calibración tienen por objetivo exportar modelos entrenados que sirvan para la predicción de valores de referencia (USD/M2)
